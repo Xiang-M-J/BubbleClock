@@ -1,22 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Shapes;
 
 namespace TextShine
 {
-    class Particle
+    // Value-only state: no UI elements, brushes or animation clocks per particle.
+    internal struct Particle
     {
-        /// <summary>
-        /// 形状
-        /// </summary>
-        public Ellipse Shape;
-        /// <summary>
-        /// 坐标
-        /// </summary>
-        public Point Position;
+        public Point From;
+        public Point Target;
+        public double Radius;
+        public double Phase;
+        public double Speed;
+        public int ColorIndex;
     }
 }
